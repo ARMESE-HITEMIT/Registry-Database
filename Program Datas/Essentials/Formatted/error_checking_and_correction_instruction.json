@@ -681,7 +681,7 @@
                         },
                         {
                             "id": "exception.invalid_path",
-                            "msg": "invalid path: element name does not exist.",
+                            "msg": "invalid path: element name OR path does not exist.",
                             "numerical": {
                                 "dec": 1,
                                 "hex": "0x0000000000000001"
@@ -690,7 +690,7 @@
                         },
                         {
                             "id": "exception.invalid_path",
-                            "msg": "invalid path: element is not a value.",
+                            "msg": "invalid path: element is not a string.",
                             "numerical": {
                                 "dec": 2,
                                 "hex": "0x0000000000000002"
@@ -1015,17 +1015,17 @@
                             ]
                         },
                         {
-                            "id": "exception.registry_database_host_controller",
-                            "msg": "server: registry database host server is already running",
+                            "id": "exception.registry_database_file",
+                            "msg": "server: registry database file is opened by another program",
                             "numerical": {
-                              "dec": 35,
-                              "hex": "0x0000000000000023"
+                                "dec": 35,
+                                "hex": "0x0000000000000023"
                             },
                             "stack_call": []
                         },
                         {
-                            "id": "exception.registry_database_host_controller",
-                            "msg": "server: registry database host server is already running",
+                            "id": "exception.invalid_input",
+                            "msg": "exception: pointer to a object in input cannot be null",
                             "numerical": {
                                 "dec": 36,
                                 "hex": "0x0000000000000024"
@@ -1033,11 +1033,20 @@
                             "stack_call": []
                         },
                         {
-                            "id": "exception.registry_database_host_controller",
-                            "msg": "server: cannot find server host",
+                            "id": "exception.memory_allocation",
+                            "msg": "memory allocation failed: memory error wen try to allocate due to lack of memory",
                             "numerical": {
                                 "dec": 37,
                                 "hex": "0x0000000000000025"
+                            },
+                            "stack_call": []
+                        },
+                        {
+                            "id": "exception.registry_database_usuage",
+                            "msg": "exception: using an outdated or uninitiated database object",
+                            "numerical": {
+                                "dec": 38,
+                                "hex": "0x0000000000000026"
                             },
                             "stack_call": []
                         }

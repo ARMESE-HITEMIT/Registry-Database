@@ -17,8 +17,11 @@
     <Project Path="Program Files/shell_registry_editor/shell_registry_editor.vcxproj" Id="140d870d-df83-4011-b19e-cac414cdbbac" />
   </Folder>
   <Folder Name="/root/Program Libraries/">
+    <File Path="Program Datas/Essentials/Formatted/error_checking_and_correction_instruction.json" />
     <Project Path="Program Libraries/registry_editor/registry_editor.vcxproj" Id="a6659ab6-29a6-4165-a9f3-be026dc7692c" />
     <Project Path="Program Libraries/system/system.vcxproj" Id="2f1e4880-2912-43a1-9e72-5122ad0a86d8" />
-    <Project Path="Program Libraries/utilityX/utilityX.vcxproj" Id="809cc6e4-e10a-4235-9fb4-3fbaf324b5c7" />
+  </Folder>
+  <Folder Name="/root/Test/">
+    <Project Path="Test/Dev-Test/Dev-Test.vcxproj" Id="bbd50f09-c7f2-4617-9ab6-4e851d882a19" />
   </Folder>
 </Solution>

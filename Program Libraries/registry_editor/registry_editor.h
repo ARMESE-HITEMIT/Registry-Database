@@ -335,7 +335,7 @@ namespace registry_editor {
                 throw platform_core::ecc{ 2, 8 };
 
             QWORD start = root_len + 1;
-            while (true) {
+            for (;;) {
                 QWORD i = start;
                 while (i < n && path[static_cast<size_t>(i)] != '>')
                     ++i;
@@ -837,7 +837,7 @@ namespace registry_editor {
             }
 
             std::thread([ls, fn]() {
-                while (true) {
+                for (;;) {
                     try {
                         Op op = static_cast<Op>(read_pod<BYTE>(ls));
                         if (op == Op::UPDATE_TRIGGER) {

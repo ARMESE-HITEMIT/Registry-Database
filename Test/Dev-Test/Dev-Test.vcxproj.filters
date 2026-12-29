@@ -15,8 +15,23 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="registry_editor_service_local.cpp">
+    <ClCompile Include="Dev-Test.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="test.bin">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="test2.regx">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="test2.regx.mmap">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Dev-Test.exe" />
+    <None Include="TEMP.cpp">
+      <Filter>Resource Files</Filter>
+    </None>
   </ItemGroup>
 </Project>

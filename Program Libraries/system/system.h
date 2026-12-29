@@ -84,7 +84,6 @@
 #include <array>
 #include <atomic>
 #include <chrono>
-#include <concepts>
 #include <condition_variable>
 #include <cstddef>
 #include <cstdint>
@@ -172,8 +171,12 @@ __pragma(pack(pop))
 
 namespace platform_core {
     struct ecc {
-        QWORD class_id = 0;
-        QWORD error_code = 0;
+        DWORD class_id = 0;
+        DWORD error_code = 0;
+
+        bool is_safe() {
+            return (class_id == 0 && error_code == 0);
+        }
     };
 }
 
